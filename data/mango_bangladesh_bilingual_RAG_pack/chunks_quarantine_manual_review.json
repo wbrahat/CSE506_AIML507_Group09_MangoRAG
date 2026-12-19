@@ -1,0 +1,62 @@
+[
+  {
+    "chunk_id": "NIPHM_Mango_AESA_IPM_0067",
+    "doc_id": "NIPHM_Mango_AESA_IPM",
+    "source": "NIPHM AESA IPM Package - Mango",
+    "doc_type": "official_ipm_pdf",
+    "section": "3. Spanish needles Biden",
+    "pages": [
+      "37"
+    ],
+    "text": "[NIPHM AESA IPM Package - Mango | 3. Spanish needles Biden]\ndactylon (L.) Pers. (Poaceae) rotundus L. (Cypraceae) spilosa L., (Asteraceae) 4. Coatbuttons, Tridax procumbens L., (Asteraceae) 5. Silk leaf, Lagascea mollis Cav, (Asteraceae) 6. Madras leaf-flower, Phyllanthus madraspatensis L, (Euphorbiaceae) 7. Orange mistletoe, Dendrophthoegl abrescens, (Loranthaceae)",
+    "country": "IN_",
+    "text_original": "[NIPHM AESA IPM Package - Mango | 3. Spanish needles Biden]\ndactylon (L.) Pers. (Poaceae) rotundus L. (Cypraceae) spilosa L., (Asteraceae) 4. Coatbuttons, Tridax procumbens L., (Asteraceae) 5. Silk leaf, Lagascea mollis Cav, (Asteraceae) 6. Madras leaf-flower, Phyllanthus madraspatensis L, (Euphorbiaceae) 7. Orange mistletoe, Dendrophthoegl abrescens, (Loranthaceae)",
+    "referenced_urls": [],
+    "language": "en",
+    "text_bn": null,
+    "embedding_text": "[NIPHM AESA IPM Package - Mango | 3. Spanish needles Biden]\ndactylon (L.) Pers. (Poaceae) rotundus L. (Cypraceae) spilosa L., (Asteraceae) 4. Coatbuttons, Tridax procumbens L., (Asteraceae) 5. Silk leaf, Lagascea mollis Cav, (Asteraceae) 6. Madras leaf-flower, Phyllanthus madraspatensis L, (Euphorbiaceae) 7. Orange mistletoe, Dendrophthoegl abrescens, (Loranthaceae)",
+    "source_country": "India",
+    "target_region": "Non-Bangladesh reference; local applicability must be checked",
+    "crop": "mango",
+    "source_year": null,
+    "content_kind": "source_extracted_text",
+    "translation_status": "not_translated",
+    "quality_flags": [
+      "excluded_from_faiss_pending_manual_re-extraction_from_original_PDF"
+    ],
+    "partial_abstract": false,
+    "applicability_note": "Check source context and local applicability before giving farmer advice.",
+    "index_eligible": false,
+    "quality_status": "quarantined_unreliable_extraction"
+  },
+  {
+    "chunk_id": "NIPHM_Mango_AESA_IPM_0094",
+    "doc_id": "NIPHM_Mango_AESA_IPM",
+    "source": "NIPHM AESA IPM Package - Mango",
+    "doc_type": "official_ipm_pdf",
+    "section": "5. Bacterial canker",
+    "pages": [
+      "55"
+    ],
+    "text": "[NIPHM AESA IPM Package - Mango | 5. Bacterial canker]\n**Favourable conditions:**\n- Spring session is responsible for the development of diseases. 1. 2. 3. Disease symptoms",
+    "country": "IN_",
+    "text_original": "[NIPHM AESA IPM Package - Mango | 5. Bacterial canker]\n**Favourable conditions:**\n- Spring session is responsible for the development of diseases. 1. 2. 3. Disease symptoms nms&sa=X&ei=UqERU6eEAsizrAeIqoCgCw&ved=0CAgQ_AUoAA&biw=1280&bih=656&dpr=1",
+    "referenced_urls": [],
+    "language": "en",
+    "text_bn": null,
+    "embedding_text": "[NIPHM AESA IPM Package - Mango | 5. Bacterial canker]\n**Favourable conditions:**\n- Spring session is responsible for the development of diseases. 1. 2. 3. Disease symptoms",
+    "source_country": "India",
+    "target_region": "Non-Bangladesh reference; local applicability must be checked",
+    "crop": "mango",
+    "source_year": null,
+    "content_kind": "source_extracted_text",
+    "translation_status": "not_translated",
+    "quality_flags": [
+      "excluded_from_faiss_pending_manual_re-extraction_from_original_PDF"
+    ],
+    "partial_abstract": false,
+    "applicability_note": "Check source context and local applicability before giving farmer advice.",
+    "index_eligible": false,
+    "quality_status": "quarantined_unreliable_extraction"
+  }
+]

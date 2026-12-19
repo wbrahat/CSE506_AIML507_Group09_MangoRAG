@@ -1,0 +1,29 @@
+{
+  "original_chunks": 167,
+  "retained_original_chunks": 165,
+  "quarantined_original_chunks": 2,
+  "new_bilingual_summaries": 13,
+  "total_indexable_chunks": 178,
+  "unique_chunk_ids": 178,
+  "country_counts_original": {
+    "IN_": 160,
+    "BD_": 1,
+    "PK_": 1,
+    "AU_": 2,
+    "INT_": 1,
+    "MY_": 1,
+    "PH_": 1
+  },
+  "quarantined_ids": [
+    "NIPHM_Mango_AESA_IPM_0067",
+    "NIPHM_Mango_AESA_IPM_0094"
+  ],
+  "original_raw_text_preserved": true,
+  "old_faiss_index_rebuilt": false,
+  "notes": [
+    "New local sources are represented by bilingual paraphrase summaries; the full PDF texts are not embedded in this offline package.",
+    "Run download_ingest_sources.py in Kaggle with Internet enabled to extract full PDF text and make chunks_metadata_expanded.json.",
+    "Do not pair the previous mango.index with the new metadata; the vector order/count/model changed. Run the patched notebook to create a fresh BGE-M3 index.",
+    "Legacy chunks remain original English; BGE-M3 is used for cross-lingual Bangla-query retrieval. The new Bangladesh source summaries include text_bn."
+  ]
+}

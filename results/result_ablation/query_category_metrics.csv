@@ -1,0 +1,4 @@
+query_category,Full multi-agent (Qwen),No-verifier (Qwen),Single-pass RAG (Qwen)
+Symptom verification,0.8571428571428571,0.8571428571428571,0.5714285714285714
+Organic/preventive management,1.0,1.0,1.0
+Out-of-corpus/safe refusal,,,

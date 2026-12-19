@@ -1,0 +1,4 @@
+configuration,questions,accuracy,refusal_accuracy,ragas_faithfulness,precision_at_4,citation_correctness,mean_latency_sec,mean_input_tokens,mean_output_tokens,mean_total_tokens
+Full multi-agent (Qwen),10,0.8888888888888888,,,0.075,1.0,313.5094,12845.5,4283.8,17129.3
+No-verifier (Qwen),10,0.8888888888888888,,,0.1,1.0,93.62660000000001,3533.0,1236.5,4769.5
+Single-pass RAG (Qwen),10,0.6666666666666666,,,0.0,0.0,50.3204,1784.8,653.6,2438.4

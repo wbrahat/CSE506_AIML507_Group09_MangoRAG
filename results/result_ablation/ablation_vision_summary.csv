@@ -1,0 +1,4 @@
+mode,image_questions,vision_class_accuracy,mean_vision_confidence
+full_multi_agent,7,1.0,0.9998714285714286
+no_verifier,7,1.0,0.9998714285714286
+single_pass_rag,7,1.0,0.9998714285714286
